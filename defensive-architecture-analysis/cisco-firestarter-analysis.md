@@ -589,7 +589,7 @@ The following confidence levels distinguish findings directly supported by CISA/
 
 The highest-confidence judgments are those directly supported by CISA/NCSC technical analysis, including FIRESTARTER's persistence behavior and the assessed exploitation of vulnerable Cisco infrastructure.
 
-Architectural conclusions—such as the value of independent telemetry and internal segmentation—are assessed with high confidence because they directly address the failure condition demonstrated by the incident: a security appliance responsible for enforcing trust can itself become compromised.
+Architectural conclusions, such as the value of independent telemetry and internal segmentation, are assessed with high confidence because they directly address the failure condition demonstrated by the incident: a security appliance responsible for enforcing trust can itself become compromised.
 
 > **Analyst Note:** Static indicators should be treated as investigative leads rather than permanent signatures. Behavioral analysis, configuration validation, and forensic examination provide greater resilience against adversary modifications to filenames, processes, and other observable artifacts.
 
