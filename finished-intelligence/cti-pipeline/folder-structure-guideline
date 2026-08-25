@@ -1,0 +1,31 @@
+threat-intelligence-portfolio/
+├── README.md                          ← top-level: intel cycle overview, links to each subfolder
+├── intelligence-requirements/         ← (empty for now, future PIRs/collection plans)
+├── defensive-architecture-analysis/   ← (empty for now, future arch review work)
+└── finished-intelligence/
+    └── cti-pipeline/                  ← this project lives here, self-contained
+        ├── README.md        DONE | UPDATE WITH PROGRESS          ← project-specific README (what we already built)
+        ├── docs/
+        │   ├── roadmap.md
+        │   └── decisions.md     DONE      ← ADR-style notes: why ThreatFox first, why SQLite→Postgres, etc.
+        ├── ingestion/
+        │   ├── threatfox.py
+        │   ├── otx.py                 ← added in Phase 3
+        │   └── nvd.py                 ← added in Phase 3
+        ├── processing/
+        │   ├── normalize.py
+        │   ├── llm_triage.py          ← added in Phase 2
+        │   ├── extract_iocs.py        ← added in Phase 5
+        │   └── prompts/               ← versioned prompt templates, own subfolder
+        ├── storage/
+        │   ├── db.py
+        │   └── models.py
+        ├── dashboard/
+        │   └── app.py                 ← added in Phase 4
+        ├── scripts/
+        │   ├── run_ingestion.py
+        │   └── weekly_digest.py       ← added in Phase 4
+        ├── tests/
+        │   └── test_normalize.py
+        ├── requirements.txt
+        └── .gitignore
