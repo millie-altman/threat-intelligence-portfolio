@@ -35,6 +35,10 @@ DoD, or private sector environments.
 |--------|------|-------------|
 | [Phishing Triage Investigation](./finished-intelligence/phishing-triage-report.md) | Incident Analysis | Alert triage and phishing campaign analysis |
 | [Ransomware Threat Intelligence Brief](./finished-intelligence/ransomware-tic-brief.md) | TIC Brief | Threat actor TTPs, IOCs, and defensive recommendations |
+| [Interior Alaska Case Study](./finished-intelligence/interior-alaska-case-study.md) | Regional Case Study | Public incident reporting combined with community survey data |
+| [Cisco FIRESTARTER Analysis](./defensive-architecture-analysis/cisco-firestarter-analysis.md) | Defensive Architecture | Backdoor on perimeter devices and the controls that contain it |
+| [Blue Stripe Tech Architecture](./defensive-architecture-analysis/defensive-architecture-analysis.md) | Defensive Architecture | Zero Trust design for a fictional DoD contractor |
+| [Blue Stripe Tech PIRs](./intelligence-requirements/blue-stripe-tech-pirs.md) | Intelligence Requirements | Five requirements that task the other products |
 
 ---
 

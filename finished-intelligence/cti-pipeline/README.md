@@ -82,9 +82,6 @@ trust in production.
 - [ ] Phase 5 — IOC extraction from unstructured text (advisories, blog posts)
 - [ ] Phase 6 (stretch) — campaign clustering via embeddings, alerting bot
 
-Full phase-by-phase breakdown, written to be pasted directly into GitHub
-issues, lives in [`docs/roadmap.md`](docs/roadmap.md).
-
 ## Stack
 
 Python, SQLite (local) / Postgres (prod), an LLM API for the triage layer,
