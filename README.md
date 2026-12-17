@@ -25,10 +25,10 @@ The purpose of this repository is to bridge low-level malware behavior with high
 
 | Malware          | Type                        | Attributed Actor                                    | ATT&CK ID | Report                                      |
 | ---------------- | --------------------------- | --------------------------------------------------- | --------- | ------------------------------------------- |
-| WannaCry         | Ransomware Cryptoworm       | Lazarus Group (DPRK)                                | S0366     | [View](./wanna-cry-analysis-report.md)      |
-| LockBit          | Ransomware-as-a-Service     | LockBit RaaS Ecosystem                              | S1202     | [View](./lockbit-analysis-report.md)        |
-| BlackCat / ALPHV | Ransomware-as-a-Service     | ALPHV RaaS Ecosystem / Scattered Spider Association | S1068     | [View](./blackcat-alphv-analysis-report.md) |
-| Cl0p             | Ransomware / Data Extortion | TA505 / Cl0p Operators                              | S0575     | [View](./cl0p-analysis-report.md)           |
+| WannaCry         | Ransomware Cryptoworm       | Lazarus Group (DPRK)                                | S0366     | [View](./reports/wanna-cry-analysis-report.md)      |
+| LockBit          | Ransomware-as-a-Service     | LockBit RaaS Ecosystem                              | S1202     | [View](./reports/lockbit-analysis-report.md)        |
+| BlackCat / ALPHV | Ransomware-as-a-Service     | ALPHV RaaS Ecosystem / Scattered Spider Association | S1068     | [View](./reports/blackcat-alphv-analysis-report.md) |
+| Cl0p             | Ransomware / Data Extortion | TA505 / Cl0p Operators                              | S0575     | [View](./reports/cl0p-analysis-report.md)           |
 
 ---
 
@@ -105,8 +105,8 @@ This collection focuses on ransomware evolution — from self-propagating worms 
 | Repository                                                                            | Relationship                                                                     |
 | ------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------- |
 | [Threat Actor Profiles](https://github.com/millie-altman/threat-actor-profiles)       | Adversary profiles tied to malware attribution (Lazarus, Scattered Spider, etc.) |
-| [Cybersecurity Portfolio](https://github.com/millie-altman/cybersecurity-portfolio)   | Case studies and threat intelligence reports                                     |
-| [Home SOC Lab](https://github.com/millie-altman/home-soc-lab)                         | Lab environment used for validation and testing                                  |
+| [Threat Intelligence Portfolio](https://github.com/millie-altman/threat-intelligence-portfolio) | Finished intelligence reports and architecture analysis |
+| [CTI Research Lab](https://github.com/millie-altman/cti-research-lab) | Adversary emulation and detection engineering lab |
 | [Python Security Projects](https://github.com/millie-altman/python-security-projects) | Automation tools supporting analysis workflows                                   |
 
 ---
