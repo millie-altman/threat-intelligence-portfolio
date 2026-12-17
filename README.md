@@ -29,6 +29,18 @@ DoD, or private sector environments.
 
 ---
 
+## What's Inside
+
+| Folder | Contents |
+|--------|----------|
+| [finished-intelligence](./finished-intelligence/) | Investigations, briefs and case studies |
+| [threat-actor-profiles](./threat-actor-profiles/) | Volt Typhoon, APT29, Lazarus Group, Scattered Spider, ShinyHunters |
+| [malware-analysis](./malware-analysis/) | WannaCry, LockBit, BlackCat/ALPHV and Cl0p reports |
+| [defensive-architecture-analysis](./defensive-architecture-analysis/) | Security architecture and trust boundary analysis |
+| [intelligence-requirements](./intelligence-requirements/) | Priority Intelligence Requirements and how they are built |
+
+---
+
 ## Intelligence Products
 
 | Report | Type | Description |
