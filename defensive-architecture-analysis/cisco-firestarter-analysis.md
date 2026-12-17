@@ -275,7 +275,7 @@ Patching closes the known exploitation path. It does not, by itself, establish t
 
 Traditional perimeter architectures treat the firewall or VPN gateway as a trusted enforcement point responsible for controlling traffic between the internet and internal systems. FIRESTARTER demonstrates what happens when that trust assumption fails.
 
-![FIRESTARTER Compromised Trust Boundary](./images/firestarter-trust-boundary.png)
+![FIRESTARTER Compromised Trust Boundary](./images/compromised-trust-boundary.png)
 
 A compromised Cisco ASA/FTD device changes the role of the perimeter appliance from a **security enforcement point** into a potentially trusted position controlled by the adversary.
 
