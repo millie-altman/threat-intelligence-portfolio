@@ -1,5 +1,7 @@
 # Cybercriminal Threat Actor Profiles
 
+> 📖 **Write-ups on Cyber Grad Chronicles:** [Scattered Spider](https://cybergradchronicles.com/research/scattered-spider) · [ShinyHunters](https://cybergradchronicles.com/research/shinyhunters)
+
 ![Threat Intelligence](https://img.shields.io/badge/Focus-Cyber%20Threat%20Intelligence-darkred)
 ![Threat Actors](https://img.shields.io/badge/Category-Cybercriminal-blue)
 ![MITRE ATT\&CK](https://img.shields.io/badge/Framework-MITRE%20ATT%26CK-red)

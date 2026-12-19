@@ -1,5 +1,7 @@
 # Threat Intelligence Portfolio
 
+> 📖 **Write-up on Cyber Grad Chronicles:** [Threat Intelligence on Cyber Grad Chronicles](https://cybergradchronicles.com/research#threat-intelligence)
+
 **Millie Altman** | Cybersecurity Analyst | CTI & Threat Research
 
 ![CTI](https://img.shields.io/badge/Focus-Cyber%20Threat%20Intelligence-purple)

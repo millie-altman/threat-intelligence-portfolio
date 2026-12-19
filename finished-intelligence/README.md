@@ -1,4 +1,6 @@
 # Finished Intelligence Products
+
+> 📖 **Write-up on Cyber Grad Chronicles:** [Ransomware TIC Brief](https://cybergradchronicles.com/research/ransomware-tic-brief)
 This folder contains completed threat intelligence reports and analysis 
 products formatted as professional CTI deliverables.
 | Report | Description |

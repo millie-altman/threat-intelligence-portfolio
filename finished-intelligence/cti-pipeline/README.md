@@ -1,5 +1,7 @@
 # CTI Pipeline with AI-Assisted Triage
 
+> 📖 **Write-up on Cyber Grad Chronicles:** [CTI Pipeline Engineering Journal](https://cybergradchronicles.com/research/cti-pipeline-engineering-journal)
+
 An ongoing project that ingests threat intelligence from open feeds, normalizes
 it into a common schema, and uses an LLM to summarize, classify, and score it;
 producing finished intelligence with full source attribution and confidence

@@ -1,5 +1,7 @@
 # Threat Actor Profiles
 
+> 📖 **Write-ups on Cyber Grad Chronicles:** [APT29](https://cybergradchronicles.com/research/apt29) · [Volt Typhoon](https://cybergradchronicles.com/research/volt-typhoon) · [Lazarus Group](https://cybergradchronicles.com/research/lazarus-group) · [Scattered Spider](https://cybergradchronicles.com/research/scattered-spider) · [ShinyHunters](https://cybergradchronicles.com/research/shinyhunters)
+
 **Analyst:** Millie Altman | Threat Intelligence Research  
 **Focus:** Nation-State & Cybercriminal Threat Actor Analysis  
 **Frameworks:** MITRE ATT&CK | Diamond Model | Cyber Kill Chain  
